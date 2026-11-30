@@ -1,11 +1,11 @@
 {
-    "version": "1.22.0",
+    "version": "1.23.0",
     "description": "Local message bus and shared memory for coding agents",
     "homepage": "https://github.com/ericfitz/agentbus",
     "license": "Apache-2.0",
     "architecture": {
-        "64bit": { "url": "https://github.com/ericfitz/agentbus/releases/download/v1.22.0/agentbus-v1.22.0-windows-amd64.zip", "hash": "5a9af71908b807f8c4fd48a1bb0c8ab7445b0091f56873891e07c313210a1375" },
-        "arm64": { "url": "https://github.com/ericfitz/agentbus/releases/download/v1.22.0/agentbus-v1.22.0-windows-arm64.zip", "hash": "ab52887a8ce4e13136863261abe2db290571c8904ac90ecce65366d24d271d3d" }
+        "64bit": { "url": "https://github.com/ericfitz/agentbus/releases/download/v1.23.0/agentbus-v1.23.0-windows-amd64.zip", "hash": "c3562a22aaa5b54025f15ea25d49a2a31f6524b1747142a62e71aeed9cc50dc4" },
+        "arm64": { "url": "https://github.com/ericfitz/agentbus/releases/download/v1.23.0/agentbus-v1.23.0-windows-arm64.zip", "hash": "44c22223bbc5a173df363bd8a20506cab534915695db0c994237320ca3408763" }
     },
     "bin": "agentbus.exe",
     "checkver": { "github": "https://github.com/ericfitz/agentbus" },
